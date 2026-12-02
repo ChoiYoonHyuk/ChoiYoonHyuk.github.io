@@ -6,6 +6,27 @@ author_profile: true
 redirect_from: 
   - /about.html
 ---
+
+<div style="background-color: #faf4e9; border-left: 4px solid #b5894b; padding: 16px 20px; margin: 0 0 1.5em 0; border-radius: 4px;">
+
+  <strong style="font-size: 1.2em; color: #95652e;">
+    We Are Recruiting! (학·석·박 연구생 모집 중)
+  </strong>
+
+  <p style="margin: 8px 0 0 0;">
+    We are looking for motivated undergraduate and graduate students
+    to join our lab.
+    For more details, please visit the
+    <a href="/join/" style="font-weight: bold;">Recruiting page</a>.
+  </p>
+
+</div>
+
+About Me
+========
+
+<div style="width: 50px; border-bottom: 3px solid #b5894b; margin-bottom: 1em;"></div>
+
 <div style="display: flex; align-items: flex-start; gap: 40px;">
 
 <div style="flex: 1;">
@@ -17,6 +38,7 @@ I joined Sookmyung Women’s University as an Assistant Professor (Sep. '25). I 
 </div>
 
 </div>
+
 
 News
 ======
