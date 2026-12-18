@@ -31,15 +31,6 @@ author_profile: true
   </div>
 
   <div style="width: 45%; display: flex; align-items: center; gap: 12px;">
-    <img src="https://github.com/user-attachments/assets/3f80becf-6749-47b9-aa7d-49e2b38c14bc"
-         style="width:120px;height:120px;object-fit:cover;border-radius:8px;flex-shrink:0;">
-    <div>
-      <strong>신하원</strong><br>
-      B.S. student (2025. 12 ~ )
-    </div>
-  </div>
-
-  <div style="width: 45%; display: flex; align-items: center; gap: 12px;">
     <img src="https://github.com/user-attachments/assets/138dd72b-2e11-4797-a771-b87607c2d13a"
          style="width:120px;height:120px;object-fit:cover;border-radius:8px;flex-shrink:0;">
     <div>
@@ -79,6 +70,15 @@ author_profile: true
 
 <h2>Alumni</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 40px;">
+  
+  <div style="width: 45%; display: flex; align-items: center; gap: 12px;">
+    <img src="https://github.com/user-attachments/assets/3f80becf-6749-47b9-aa7d-49e2b38c14bc"
+         style="width:120px;height:120px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <strong>신하원</strong><br>
+      B.S. student (~ 2026. 08)
+    </div>
+  </div>
 
   <div style="width: 45%; display: flex; align-items: center; gap: 12px;">
     <img src="https://github.com/user-attachments/assets/9448f39d-99c9-41a7-b2ad-774c551131e0"
